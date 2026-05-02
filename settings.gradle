@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)  // ✅ FIXED
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }       // ✅ REQUIRED
+        maven { url "https://chaquo.com/maven" }
+    }
+}
+
+rootProject.name = "FocusGuard"
+include ':app'
